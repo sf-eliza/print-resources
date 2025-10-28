@@ -77,4 +77,10 @@ const resources = [
       "/s/Data-Driven-Strategic-Planning-for-Schools-FINAL-2.pdf",
       ["Presentations", "Strategic Planning & Impact Evaluation"]
     ],
+    [
+      "Time and Effort Requirements",
+      "https://images.squarespace-cdn.com/content/v1/6890c5c76857fe20a5bed7a4/ac740257-1b4b-4431-b578-435403bc1144/Time+and+Effort+Resource.png",
+      "/s/Time-and-Effort-Requirements-Resource.pdf",
+      ["Federal Programs & State Reporting"]
+    ],
   ];
